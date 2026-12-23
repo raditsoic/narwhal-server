@@ -3,6 +3,8 @@ name = "narwhal-hub"
 version = "0.1.0"
 edition = "2021"
 description = "Self-hosted Rust microkernel hub for narwhal personal Android dashboard"
+repository = "https://github.com/raditsoic/narwhal-server"
+license = "MIT"
 
 [dependencies]
 axum = "0.8"

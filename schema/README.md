@@ -1,6 +1,6 @@
 # Narwhal Shared Contract (`schema/`)
 
-Versioned (`schema_version: "1.0"`) JSON Schema definitions and canonical fixtures shared between the Rust Hub (`backend/`) and the Android Microkernel Shell (`android/`).
+Versioned (`schema_version: "1.0"`) JSON Schema definitions and canonical fixtures shared between the Rust Hub ([`raditsoic/narwhal-server`](https://github.com/raditsoic/narwhal-server)) and the Android Microkernel Shell ([`raditsoic/narwhal`](https://github.com/raditsoic/narwhal)).
 
 ## Files
 - `theme-config.schema.json` — Theme tokens, layout mode, and semantic palette (`Polar Night`, `Deep Sea`, `Iceberg`).
@@ -8,4 +8,4 @@ Versioned (`schema_version: "1.0"`) JSON Schema definitions and canonical fixtur
 - `sdui.schema.json` — Server-Driven UI widget envelope (`SduiPayload`), node tree (`SduiNode`), and action contract (`SduiAction`).
 - `tab-config.schema.json` — Bottom navigation tab definitions (4A customizable tab bar).
 - `sync-batch.schema.json` — Outbox sync request/response contract (`/v1/sync`).
-- `fixtures/` — Canonical JSON fixtures validated by `cargo test` in `backend/`.
+- `fixtures/` — Canonical JSON fixtures validated by `cargo test`.

@@ -1,9 +1,9 @@
-# narwhal-backend (`narwhal-hub`)
+# narwhal-server (`narwhal-hub`)
 
 Self-hosted Rust microkernel hub for **narwhal**, a quiet, fast personal Android dashboard.
 There is no AI chat or AI UI inside the app — external coding agents connect to `narwhal-hub` over MCP to author and push plugins, SDUI layouts, and logic, while the Android shell renders them offline-first.
 
-- **Android companion repository:** [`raditsoic/narwhal-android`](https://github.com/raditsoic/narwhal-android)
+- **Android companion repository:** [`raditsoic/narwhal`](https://github.com/raditsoic/narwhal)
 - **Visual design system & themes:** [DESIGN.md](DESIGN.md) (`Polar Night` default, `Deep Sea`, `Iceberg`)
 - **System architecture & phased roadmap:** [docs/architecture-spec.md](docs/architecture-spec.md)
 - **Shared v1 JSON Schemas & fixtures:** [schema/](schema/)
@@ -13,7 +13,7 @@ There is no AI chat or AI UI inside the app — external coding agents connect t
 ## Repository Layout
 
 ```text
-narwhal-backend/
+narwhal-server/
 ├── Cargo.toml                  # Rust crate manifest (`narwhal-hub`)
 ├── src/                        # Axum HTTP server, SQLx store, seed data, schema validation
 ├── migrations/                 # SQLite migrations (+ Postgres-compatible SQL in migrations/postgres/)
